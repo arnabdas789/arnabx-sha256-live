@@ -2,7 +2,7 @@
 
 Compute instant SHA-256 digests in the browser.
 
-- **Live App:** https://github.io{next.slug}/
+- **Live App:** https://github.io/arnabx-sha256-live/
 - **Author:** [@arnabdas789](https://github.com)
 
 ---
